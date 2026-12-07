@@ -45,22 +45,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>Claude Academy Completion Badge</strong><br/>
-      <sub><b>Issuer:</b> Claude Academy</sub><br/><br/>
+      <strong>Building effective human-agent teams(beta)</strong><br/>
+      <sub><b>Issuer:</b> Anthropic</sub><br/><br/>
       <a href="https://academy.claude.com/verify/57e703aa330f2bc02958e7656c7b69e1">
         <img src="https://img.shields.io/badge/Verify_Credential-181717?style=for-the-badge&logo=github&logoColor=white" alt="Verify Claude Academy Badge 1"/>
       </a>
     </td>
     <td width="33%" valign="top">
-      <strong>Claude Academy Completion Badge</strong><br/>
-      <sub><b>Issuer:</b> Claude Academy</sub><br/><br/>
+      <strong>Ai Fluency: Framework and Foundations</strong><br/>
+      <sub><b>Issuer:</b> Anthropic</sub><br/><br/>
       <a href="https://academy.claude.com/verify/5244619a891c7ee047919189d819d5f5">
         <img src="https://img.shields.io/badge/Verify_Credential-181717?style=for-the-badge&logo=github&logoColor=white" alt="Verify Claude Academy Badge 2"/>
       </a>
     </td>
     <td width="33%" valign="top">
       <strong>Introduction to Generative AI</strong><br/>
-      <sub><b>Issuer:</b> Google Skills</sub><br/><br/>
+      <sub><b>Issuer:</b> Google</sub><br/><br/>
       <a href="https://www.skills.google/public_profiles/03d600f5-7cb4-4aa3-98d0-4a97378200e8/badges/30162766">
         <img src="https://img.shields.io/badge/Verify_Badge-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Verify Google Skills Badge"/>
       </a>
