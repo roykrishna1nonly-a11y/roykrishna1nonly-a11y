@@ -3,7 +3,7 @@
 # Hi there! 👋
 ### 🚀 Curious Mind | Exploring Software Engineering, DSA & AI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-roy-207319411/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-rai-207319411/)
 
 </div>
 
@@ -36,7 +36,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
 
 ---
 
@@ -70,20 +70,13 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Krishna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishna-roy&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krishna-roy&layout=compact&theme=dark)
-
 </div>
 
 ---
 
 ### 📫 Connect with Me
 
-- 💼 **LinkedIn:** [krishna-roy](https://www.linkedin.com/in/krishna-roy-207319411/)
+- 💼 **LinkedIn:** [Krishna Rai](https://www.linkedin.com/in/krishna-rai-207319411/)
 - 📧 **Email:** `roykrishna1nonly@gmail.com`
 
 ---
